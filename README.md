@@ -1,6 +1,8 @@
 # Does Portfolio Optimisation Beat Equal Weights?
 
-Mean-variance optimization is the textbook way to build a portfolio, but its inputs, especially expected returns, are hard to estimate. This project tests whether optimised portfolios actually beat simply splitting money equally ($\frac{1}{N}$) when they only use information available at the time, following DeMiguel, Garlappi & Uppal (2009).
+Mean-variance optimization is the textbook way to build a portfolio, but its inputs, especially expected returns, are hard to estimate. This project tests whether optimised portfolios actually beat simply splitting money equally ($\frac{1}{N}$) when they only use information available at the time.
+A 2009 study by DeMiguel et al. found that compared to a benchmark method of equal allocation of wealth to $N$ assets, none of the methods of optimization used, such as minimum-variance and mean-variance, reliably performed better. <br>
+
 
 ## Plan
 
