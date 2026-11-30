@@ -5,6 +5,7 @@ def long_only(raw):
     w = np.clip(raw, 0, None)
     if w.sum() == 0:
         return np.full(len(raw), 1 / len(raw))
+    return w / w.sum()
 
     return w / w.sum()
 def equal_weight(n: int) -> np.ndarray:
@@ -14,7 +15,7 @@ def equal_weight(n: int) -> np.ndarray:
 def min_variance(S: np.ndarray) -> np.ndarray: # S = covariance matrix
     return long_only(np.linalg.solve(S, np.ones(len(S))))
 
-def max_sharpe(S: np.ndarray, mu: float) -> np.ndarray:
+def max_sharpe(S: np.ndarray, mu: np.ndarray) -> np.ndarray:
     return long_only(np.linalg.solve(S, mu))
 
 def shrink(S: np.ndarray, delta: float) -> np.ndarray:
