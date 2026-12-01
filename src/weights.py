@@ -7,7 +7,6 @@ def long_only(raw):
         return np.full(len(raw), 1 / len(raw))
     return w / w.sum()
 
-    return w / w.sum()
 def equal_weight(n: int) -> np.ndarray:
     # create a 1D np array of length n, with each element = 1/n
     return np.full(n, 1/n)
